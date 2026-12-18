@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 Pythonista Macro Shortcuts for Bug Testing Web Applications
 
 Welcome to the Pythonista Macro Shortcuts repository! This collection of Python scripts is designed to streamline your bug testing process for web applications, helping you detect vulnerabilities and improve efficiency.
